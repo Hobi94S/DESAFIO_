@@ -1,0 +1,17 @@
+{
+  "name": "home-expense-manager",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Sistema full-stack de gerenciamento de despesas domésticas.",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix frontend test",
+    "frontend:install": "npm --prefix frontend install",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "frontend:test": "npm --prefix frontend test",
+    "backend:run": "dotnet run --project backend/HomeExpenseManager.Api.csproj",
+    "backend:test": "dotnet test"
+  }
+}
